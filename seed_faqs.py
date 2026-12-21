@@ -18,6 +18,10 @@ EXAMPLES = [
         "How do I update my billing info?",
         "Go to Settings > Billing > Update Card/Address.",
     ),
+    (
+        "Where can I find the user manual?",
+        "The user manual is available in the Help section of our website.",
+        ),
 ]
 
 
