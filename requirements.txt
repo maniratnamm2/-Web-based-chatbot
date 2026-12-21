@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+sentence-transformers
+faiss-cpu        # optional – we’ll do similarity in Python, but keep for future use
